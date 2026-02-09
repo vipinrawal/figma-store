@@ -80,8 +80,8 @@ async function load() {
         }
         checkQuantity();
     });
-    buyBtn.addEventListener("click", function(){
-        window.location.href="form.html"
+    buyBtn.addEventListener("click", function () {
+        window.location.href = "form.html"
     })
     checkQuantity();
 }

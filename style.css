@@ -357,23 +357,26 @@ footer {
             cursor: not-allowed;
         }
 
-        .quantity-container{
+        .quantity-container {
             display: flex;
             align-items: center;
-            #quantity{
+
+            #quantity {
                 width: 20%;
                 border: none;
                 text-align: center;
                 font-size: 16px;
                 color: black;
             }
-            #increase{
+
+            #increase {
                 background-color: transparent;
                 padding: 5px 8px;
                 border: 1px solid black;
                 border-radius: 50%;
             }
-            #decrease{
+
+            #decrease {
                 background-color: transparent;
                 padding: 5px 10px;
                 border: 1px solid black;
@@ -383,7 +386,7 @@ footer {
     }
 }
 
-.form-container{
+.form-container {
     height: 100%;
     width: 100%;
     display: flex;
@@ -392,54 +395,86 @@ footer {
 }
 
 #form-inner-container {
-            background: white;
-            padding: 40px;
-            border-radius: 10px;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
-            max-width: 500px;
-            width: 100%;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+    width: 100%;
 }
- label {
-            display: block;
-            margin-bottom: 8px;
-            color: #333;
-            font-weight: 500;
-            font-size: 14px;
-        }
 
-        input[type="text"],
-        input[type="email"],
-        input[type="tel"],
-        select,
-        textarea {
-            width: 100%;
-            padding: 12px 15px;
-            border: 2px solid #e1e1e1;
-            border-radius: 5px;
-            font-size: 14px;
-            transition: border-color 0.3s;
-            font-family: inherit;
-        }
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 500;
+    font-size: 14px;
+}
 
-        input[type="text"]:focus,
-        input[type="email"]:focus,
-        input[type="tel"]:focus,
-        select:focus,
-        textarea:focus {
-            outline: none;
-            border-color: #667eea;
-        }
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e1e1e1;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+    font-family: inherit;
+}
 
-        textarea {
-            resize: vertical;
-            min-height: 100px;
-        }
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #667eea;
+}
 
-#submit{
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+#submit {
     background-color: #10a958;
-            border: none;
-            padding: 10px;
-            border-radius: 30px;
+    border: none;
+    padding: 10px;
+    border-radius: 30px;
+    width: 100%;
+    margin: 10px 0px;
+}
+
+@media (max-width: 700px) {
+    .form-container {
+        padding: 30px 20px;
+    }
+    nav{
+        button{
+            display: none;
+        }
+        p{
+            font-size: 30px;
+        }
+    }
+    #text-container{
+        height: fit-content;
+        padding: 20px 0px;
+        p{
+            font-size: 20px;
+        }
+    }
+    #inner-container{
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        padding: 20% 0px;
+        img{
+            height: 100%;
             width: 100%;
-            margin: 10px 0px;
+        }
+    }
 }
